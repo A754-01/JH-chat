@@ -42,22 +42,21 @@ th{color:var(--text2);font-weight:500}
 <div class="wrap">
 
   <div class="card">
-    <h2>下载 <span>Windows x64</span></h2>
-    <a class="btn" href="https://gitee.com/A754-01/JH-chat/releases/download/v1.0.01/JH%20chat%201.0.01.zip.001">JH chat 1.0.01.zip.001 <small>75.00 MB</small></a>
-    <a class="btn" href="https://gitee.com/A754-01/JH-chat/releases/download/v1.0.01/JH%20chat%201.0.01.zip.002">JH chat 1.0.01.zip.002 <small>68.03 MB</small></a>
-    <a class="btn ghost" href="https://gitee.com/A754-01/JH-chat/releases/download/v1.0.01/JH-chat-1.0.01-merge.bat">JH-chat-1.0.01-merge.bat <small>一键合并并解压</small></a>
-    <p class="muted" style="margin-top:8px">安装包 143MB，超过 Gitee 单文件上限，拆成两个分卷放在 Release 附件。三个文件下到同一文件夹，双击合并脚本即可。</p>
+    <h2>下载 <span>安装器（推荐）</span></h2>
+    <a class="btn" href="JH-chat-setup.exe">JH-chat-setup.exe <small>394 KB · 自动安装</small></a>
+    <p class="muted" style="margin-top:8px">双击安装器，自动下载 143MB 安装包、校验并装到 <code>%LOCALAPPDATA%\Programs\JH chat</code>，自动建桌面快捷方式。安装器每次启动都读 <code>version.json</code> 取最新版本，以后升级只需重新点这个按钮。</p>
+    <p class="muted">备用：整包拆成两个分卷放在 Release 附件，三个文件下到同一文件夹，双击合并脚本即可（<a href="https://gitee.com/A754-01/JH-chat/releases/tag/v1.0.01">Release 页面</a>）。</p>
   </div>
 
   <div class="card">
     <h2>安装步骤</h2>
     <ol>
-      <li>把 <code>.001</code>、<code>.002</code>、<code>合并解压.bat</code> 放到同一个文件夹</li>
-      <li>双击 <code>合并解压.bat</code>，自动合并分卷并解压出 <code>JH chat 1.0.01\</code></li>
-      <li>双击 <code>JH chat.exe</code> 启动，免安装，文件夹可随意移动</li>
+      <li>下载 <code>JH-chat-setup.exe</code></li>
+      <li>双击运行；若提示「Windows 已保护你的电脑」，点「更多信息」→「仍要运行」</li>
+      <li>进度条跑完自动装好，点「启动 JH chat」或桌面快捷方式打开</li>
       <li>用授权中心账号登录（与 JH助手 / JH备忘录 同一个账号）</li>
     </ol>
-    <p class="muted" style="margin-top:10px">合并后 zip 的 SHA256：<code>4818A778…8706080</code></p>
+    <p class="muted" style="margin-top:10px">安装包 SHA256：<code>4818A778…8706080</code></p>
   </div>
 
   <div class="card">
