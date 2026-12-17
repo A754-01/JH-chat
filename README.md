@@ -13,7 +13,7 @@ JH chat 桌面客户端（Electron）官方下载与版本发布仓库。
 
 | 文件 | 大小 | 说明 |
 | --- | --- | --- |
-| `JH-chat-setup.exe` | 394 KB | 安装器：自动下载 143MB 安装包并安装（Gitee 目录里直接点开即可下载） |
+| `JH-chat-setup.exe` | 394 KB | 安装器：自动下载 143MB 安装包并安装（Release 附件直下：https://gitee.com/A754-01/JH-chat/releases/download/v1.0.01/JH-chat-setup.exe ） |
 
 安装器每次启动都会读本仓库的 `version.json` 取最新版本与分卷地址，以后升级只换 `version.json` 和分卷，安装器不用重新发。
 
