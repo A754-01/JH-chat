@@ -5,7 +5,7 @@ JH私信（原 JH chat）桌面客户端（Electron）官方下载与版本发�
 - 最新版本：**1.0.03**（2026-12-17）
 - 发布页：https://gitee.com/A754-01/JH-chat/releases/tag/v1.0.03
 - 源码仓库：https://gitee.com/A754-01/JH-chat-Source （私有）
-- JH账号后台中心：与 JH助手 / JH备忘录 同一套账号（`app_id = jh_chat`）
+- JH账号后台中心：与 JH助手 同一套账号（`app_id = jh_chat`）
 
 ## 下载与安装
 
