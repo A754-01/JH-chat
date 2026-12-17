@@ -10,7 +10,7 @@
   "installer": {
     "file": "JH-chat-1.0.01-setup.exe",
     "size": 403456,
-    "sha256": "57d0be317afaeb6d8a6051ffedd2abf00fe65a442c76482155566a3bba84ef25",
+    "sha256": "b1cfc1b8475a94ed57d59260fa234e41de0afd1368e828dbae13b3e6dff82124",
     "url": "https://gitee.com/A754-01/JH-chat/raw/main/JH-chat-1.0.01-setup.exe"
   },
   "zip": {
