@@ -1,43 +1,40 @@
 {
   "name": "JH私信",
-  "version": "1.0.03",
-  "date": "2026-12-17",
+  "version": "1.0.04",
+  "date": "2026-12-18",
   "site_url": "https://tcnj47ll92jq.doubao.link/app/app_17m4vx8h8s4",
-  "release_page": "https://gitee.com/A754-01/JH-chat/releases/tag/v1.0.03",
+  "release_page": "https://gitee.com/A754-01/JH-chat/releases/tag/v1.0.04",
   "source_repo": "https://gitee.com/A754-01/JH-chat-Source",
   "install_dir": "JH私信",
-  "download_base": "https://gitee.com/A754-01/JH-chat/releases/download/v1.0.03/",
+  "download_base": "https://gitee.com/A754-01/JH-chat/releases/download/v1.0.04/",
   "installer": {
     "file": "JH-sixin-setup.exe",
     "size": 407552,
     "sha256": "08b9a3010339c45b64f676487fb6a49854f5b043b55b1f597ef12b30156d0b9c",
-    "url": "https://gitee.com/A754-01/JH-chat/releases/download/v1.0.03/JH-sixin-setup.exe"
+    "url": "https://gitee.com/A754-01/JH-chat/releases/download/v1.0.04/JH-sixin-setup.exe"
   },
   "zip": {
-    "file": "JH-sixin-1.0.03.zip",
-    "size": 149981190,
-    "sha256": "6fa20895741d2592bdb88a24df224bb67e68253759634ce0a1374a5f9f6dea61"
+    "file": "JH-sixin-1.0.04.zip",
+    "size": 145344971,
+    "sha256": "103dea19b16a05f36b33578955249af322c7f33888a4136f2e1ce3988904494c"
   },
   "parts": [
     {
-      "file": "JH-sixin-1.0.03.zip.001",
+      "file": "JH-sixin-1.0.04.zip.001",
       "size": 78643200,
-      "sha256": "35b3232711e34bcaef1a9b3c83dbe97b07032cb5d5aa01a173234f5ec5cf3f43"
+      "sha256": "1f03c964df49adca254b2818138b78fa2fceb4b088a946915656c967c10fc5ac"
     },
     {
-      "file": "JH-sixin-1.0.03.zip.002",
-      "size": 71337990,
-      "sha256": "cdaca3ac91299a2ae830b262be9715b0f72324eb7f0e829229dfdc1288f72583"
+      "file": "JH-sixin-1.0.04.zip.002",
+      "size": 66701771,
+      "sha256": "a26e3ce3d703c320afa9bdb7bf1645c27d2f3cd231b34cbc349a3e5255706df8"
     }
   ],
   "notes": [
-    "软件正式更名为「JH私信」，安装目录与快捷方式同步改名",
-    "新增一键登录：本机加密记住账号密码，登录页显示上次账号头像，点一下即进主界面",
-    "新增「账号与安全」页：授权账号、可用抖音账号数、当前设备与登录状态、修改密码、清除本机抖音登录态、退出登录",
-    "主界面改为深色主题（不刺眼），红色 #B0121A 作强调色；登录页保持 JH助手 版式",
-    "登录页窗口按钮为 Windows 原生扁平样式，头图可拖动窗口、双击最大化；去掉动态验证码输入框与JH账号后台中心提示行",
-    "安装器支持自定义安装位置（可装到 D 盘等非系统盘），并记住上次选择",
-    "修复：服务器后台修改「抖音账号数上限」后，打开「我」→「账号与安全」会立即复查并刷新（原需等 5 分钟或重新登录）；标题栏与面板额度保持一致",
-    "新增：后台账号列表直接显示每个账号的「抖音号 已用 / 上限 / 剩余」，客户端登录和账号增减时自动上报，无需人工核对"
+    "新增应用内更新：启动时静默检查，发现新版本由用户自行选择是否下载；更新弹窗只显示版本和更新包大小，不显示更新内容",
+    "直接下载更新分卷、校验后替换程序并自动重启，不再下载安装器；安装器只负责首次安装/修复",
+    "移除旧云端授权与旧管理员页，只保留 JH账号后台中心",
+    "保留 JH私信 更名、一键登录、账号与安全、深色主界面、自定义安装位置和账号数配额",
+    "已安装 1.0.03 的用户需手动安装一次 1.0.04，之后即可应用内更新"
   ]
 }
