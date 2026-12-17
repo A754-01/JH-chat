@@ -2,68 +2,117 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#B0121A">
 <title>JH私信 1.0.03 下载</title>
 <style>
-:root{--primary:#B0121A;--primary-dark:#7C0A0F;--header-end:#D2353A;--bg:#F4F5F7;--line:#EBEDEF;--text:#1B1D20;--text2:#69707A;--text3:#9AA1AB}
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--text);font:15px/1.6 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
-.header{background:linear-gradient(315deg,var(--header-end),var(--primary) 55%,var(--primary-dark));color:#fff;padding:48px 24px 40px;border-radius:0 0 30px 30px;text-align:center}
-.header h1{font-size:34px;letter-spacing:1px}
-.header p{opacity:.9;margin-top:8px;font-size:14px}
-.badge{display:inline-block;margin-top:16px;padding:5px 14px;border-radius:999px;background:rgba(255,255,255,.16);font-size:13px}
-.wrap{max-width:760px;margin:24px auto 60px;padding:0 20px}
-.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;margin-bottom:18px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
-.card h2{font-size:17px;margin-bottom:14px}
-.card h2 span{color:var(--primary)}
-.btn{display:flex;align-items:center;justify-content:space-between;gap:12px;text-decoration:none;color:#fff;background:linear-gradient(90deg,var(--primary),var(--header-end));border-radius:14px;padding:14px 18px;font-weight:600;margin-bottom:10px}
-.btn:hover{filter:brightness(1.06)}
-.btn small{font-weight:400;opacity:.85;font-size:12px}
-ol,ul{margin-left:20px}
-li{margin:6px 0}
-code{background:#FAF6F6;border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:13px}
-.muted{color:var(--text2);font-size:13px}
-.foot{text-align:center;color:var(--text3);font-size:12px;margin-top:26px}
+:root{
+  --primary:#B0121A; --primary-dark:#7C0A0F; --header-end:#D2353A;
+  --bg:#F4F5F7; --line:#EBEDEF; --text:#1B1D20; --text2:#69707A; --text3:#9AA1AB;
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{background:var(--bg);color:var(--text);font:15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;padding-bottom:36px}
+.hero{background:linear-gradient(315deg,var(--header-end),var(--primary) 55%,var(--primary-dark));color:#fff;padding:38px 22px 32px;border-radius:0 0 28px 28px;position:relative;overflow:hidden;text-align:center}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.10)}
+.hero:before{width:180px;height:180px;right:-50px;top:-70px}
+.hero:after{width:120px;height:120px;left:-40px;bottom:-50px}
+.hero h1{font-size:31px;font-weight:800;letter-spacing:1px;position:relative}
+.hero .sub{font-size:13px;opacity:.92;margin-top:5px;position:relative}
+.pill{display:inline-flex;align-items:center;gap:6px;margin-top:13px;padding:5px 13px;border-radius:999px;background:rgba(255,255,255,.18);font-size:12.5px;position:relative}
+.pill i{width:6px;height:6px;border-radius:50%;background:#7CFFB2;display:block}
+.wrap{max-width:620px;margin:18px auto 0;padding:0 16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;margin-bottom:14px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.card h2{font-size:16px;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.card h2 b{display:inline-block;width:4px;height:15px;border-radius:2px;background:var(--primary)}
+.btn{display:flex;align-items:center;justify-content:space-between;gap:10px;text-decoration:none;color:#fff;background:linear-gradient(90deg,var(--primary),var(--header-end));border-radius:14px;padding:15px 17px;font-weight:600;font-size:15px;margin-bottom:9px;box-shadow:0 4px 12px rgba(176,18,26,.22)}
+.btn:active{transform:translateY(1px)}
+.btn small{font-weight:400;font-size:12px;opacity:.9;white-space:nowrap}
+.steps{counter-reset:s;list-style:none}
+.steps li{counter-increment:s;position:relative;padding-left:32px;margin:9px 0;font-size:14px}
+.steps li:before{content:counter(s);position:absolute;left:0;top:1px;width:21px;height:21px;border-radius:50%;background:#FAF6F6;color:var(--primary);font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;border:1px solid #F3DDDE}
+code{background:#FAF6F6;border:1px solid var(--line);border-radius:6px;padding:1px 5px;font-size:12.5px;color:#8A1116;word-break:break-all}
+.muted{color:var(--text2);font-size:12.5px;margin-top:10px;line-height:1.7}
+.note{background:#FFF8F8;border:1px solid #F6E2E3;border-radius:12px;padding:12px 13px;font-size:12.5px;color:#8A1116;line-height:1.7;margin-top:10px}
+.tag{display:inline-block;background:#FAF6F6;color:#8A1116;border-radius:6px;padding:1px 7px;font-size:12px;margin-right:6px}
+ul.feat{list-style:none}
+ul.feat li{position:relative;padding-left:18px;margin:7px 0;font-size:14px}
+ul.feat li:before{content:"";position:absolute;left:2px;top:9px;width:6px;height:6px;border-radius:50%;background:var(--header-end)}
+.ver{width:100%;border-collapse:collapse;font-size:13px}
+.ver th,.ver td{text-align:left;padding:8px 4px;border-bottom:1px solid var(--line);vertical-align:top}
+.ver th{color:var(--text3);font-weight:500;font-size:12px}
+.hash{font-family:ui-monospace,Consolas,monospace;font-size:11.5px;color:var(--text2);word-break:break-all}
+.foot{text-align:center;color:var(--text3);font-size:12px;margin-top:16px;line-height:1.8}
+@media (max-width:380px){.hero h1{font-size:27px}}
 </style>
 </head>
 <body>
-<div class="header">
+
+<div class="hero">
   <h1>JH私信</h1>
-  <p>多抖音账号私信助手 · 授权中心统一登录</p>
-  <div class="badge">最新版本 1.0.03 · 2026-12-17</div>
+  <div class="sub">多抖音账号私信助手 · 授权中心统一登录</div>
+  <div class="pill"><i></i>最新版本 1.0.03 · Windows x64</div>
 </div>
+
 <div class="wrap">
 
   <div class="card">
-    <h2>下载 <span>安装器</span></h2>
-    <a class="btn" href="https://gitee.com/A754-01/JH-chat/releases/download/v1.0.03/JH-sixin-setup.exe">JH-sixin-setup.exe <small>398 KB · 自动安装</small></a>
-    <p class="muted" style="margin-top:8px">双击安装器，自动下载安装包、校验并安装，自动建桌面快捷方式。安装界面可自定义安装位置（例如 <code>D:\JH私信</code>），下次会记住。安装器每次启动都读 <code>version.json</code> 取最新版本，以后升级只需重新点这个按钮。</p>
-    <p class="muted">安装包整套 143MB，超过 Gitee 单文件上限，以两卷放在 <a href="https://gitee.com/A754-01/JH-chat/releases/tag/v1.0.03">Release 附件</a>，由安装器自动拉取。</p>
+    <h2><b></b>下载安装器</h2>
+    <a class="btn" href="https://gitee.com/A754-01/JH-chat/releases/download/v1.0.03/JH-sixin-setup.exe">
+      <span>JH-sixin-setup.exe</span><small>398 KB · 自动安装</small>
+    </a>
+    <div class="note">只要下这一个文件。双击后它会自动下载 143MB 安装包、校验完整性，默认装到 <code>%LOCALAPPDATA%\Programs\JH私信</code>；想装到 D 盘等其它盘，在安装界面把「安装位置」改成 <code>D:\JH私信</code> 或点「更改…」选目录，下次会记住。<br>安装器每次启动都会读最新版本，以后升级也只需要重新点这个按钮。</div>
   </div>
 
   <div class="card">
-    <h2>安装步骤</h2>
-    <ol>
-      <li>下载 <code>JH-sixin-setup.exe</code></li>
-      <li>双击运行；若提示「Windows 已保护你的电脑」，点「更多信息」→「仍要运行」</li>
-      <li>需要换盘就点「更改…」选目录，然后点「安装」</li>
-      <li>装好后点「启动 JH私信」或桌面快捷方式打开，用授权中心账号登录</li>
+    <h2><b></b>安装步骤</h2>
+    <ol class="steps">
+      <li>点上面的按钮下载 <code>JH-sixin-setup.exe</code></li>
+      <li>双击运行；若弹出「Windows 已保护你的电脑」，点「更多信息」→「仍要运行」</li>
+      <li>想装到非 C 盘：在「安装位置」里改成目标目录，或点「更改…」选盘</li>
+      <li>点「重新安装」，进度条跑完点「启动 JH私信」或桌面快捷方式打开</li>
+      <li>用授权中心账号登录（与 JH助手 / JH备忘录 同一个账号）</li>
     </ol>
+    <p class="muted">安装过程需要联网（下载 143MB，约 1～3 分钟，视网速）。</p>
   </div>
 
   <div class="card">
-    <h2>1.0.03 更新内容</h2>
-    <ul>
-      <li>软件更名为「JH私信」，安装目录与快捷方式同步改名</li>
-      <li>新增一键登录：本机加密记住账号密码，下次点头像即进主界面</li>
-      <li>新增「账号与安全」页：授权账号、可用抖音账号数、设备与登录状态、修改密码、清除本机抖音登录态</li>
-      <li>主界面改为深色主题（不刺眼），红色 #B0121A 作强调色</li>
-      <li>登录页原生窗口按钮、去动态验证码框、去授权中心提示行</li>
+    <h2><b></b>1.0.03 更新内容</h2>
+    <ul class="feat">
+      <li>软件更名为「JH私信」，安装目录与桌面快捷方式同步改名，老数据与抖音登录态保留</li>
+      <li>新增一键登录：勾选「记住账号密码」后，下次启动登录页直接显示账号头像，点一下进主界面</li>
+      <li>新增「账号与安全」页：授权账号、可用抖音账号数、当前设备与登录状态、修改密码、清除本机抖音登录态、退出登录</li>
+      <li>主界面改为深色主题（长时间看不刺眼），红色 #B0121A 作强调色；登录页保持 JH助手 版式</li>
+      <li>登录页：Windows 原生扁平窗口按钮、头图可拖动/双击最大化；去掉动态验证码输入框与授权中心提示行</li>
+      <li>安装器支持自定义安装位置（可装 D 盘等非系统盘，记住上次选择）</li>
+      <li>修复：后台改「可用抖音账号数」后不再等 5 分钟——打开左侧「我」→「账号与安全」立刻向服务器复查，标题栏与面板同步刷新</li>
     </ul>
   </div>
 
-  <p class="foot">JH私信 · https://gitee.com/A754-01/JH-chat</p>
+  <div class="card">
+    <h2><b></b>运行要求与提示</h2>
+    <ul class="feat">
+      <li>Windows 10 / 11 x64，无需管理员权限（装到当前用户目录）</li>
+      <li>首次运行需能访问授权中心 <span class="tag">1.95.8.246</span></li>
+      <li>账号需在授权中心后台开通 <span class="tag">jh_chat</span> 权限</li>
+      <li>与旧版共用数据目录，单实例锁，不能同时运行</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2><b></b>版本与校验</h2>
+    <table class="ver">
+      <tr><th>版本</th><th>日期</th><th>说明</th></tr>
+      <tr><td>1.0.03</td><td>2026-12-17</td><td>更名 JH私信、一键登录、账号与安全页、深色主题、自定义安装位置</td></tr>
+      <tr><td>1.0.02</td><td>2026-12-17</td><td>原生窗口按钮、去 TOTP 与授权中心提示行、安装器可选安装盘</td></tr>
+      <tr><td>1.0.01</td><td>2026-12-17</td><td>授权中心登录、账号数下发、登录页改版、单文件安装器</td></tr>
+    </table>
+    <p class="muted">安装包 SHA256：<br><span class="hash">59873eaeaef91c43223de1d65794c679a211435353123d211c4f398e9c6a1437</span></p>
+  </div>
+
+  <p class="foot">JH私信 · 1.0.03<br>安装包托管于 Gitee Release</p>
 </div>
+
 </body>
 </html>
+
 
