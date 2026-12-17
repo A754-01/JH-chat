@@ -1,39 +1,41 @@
 {
-  "name": "JH chat",
-  "version": "1.0.01",
+  "name": "JH私信",
+  "version": "1.0.03",
   "date": "2026-12-17",
   "site_url": "https://tcnj47ll92jq.doubao.link/app/app_17m4vx8h8s4",
-  "release_page": "https://gitee.com/A754-01/JH-chat/releases/tag/v1.0.01",
+  "release_page": "https://gitee.com/A754-01/JH-chat/releases/tag/v1.0.03",
   "source_repo": "https://gitee.com/A754-01/JH-chat-Source",
-  "install_dir": "JH chat",
-  "download_base": "https://gitee.com/A754-01/JH-chat/releases/download/v1.0.01/",
+  "install_dir": "JH私信",
+  "download_base": "https://gitee.com/A754-01/JH-chat/releases/download/v1.0.03/",
   "installer": {
-    "file": "JH-chat-setup.exe",
-    "size": 403968,
-    "sha256": "41b274ef28e2b705e304fcbdd1b3e7c445937432992b0b2853183186a308cdb8",
-    "url": "https://gitee.com/A754-01/JH-chat/raw/main/JH-chat-setup.exe"
+    "file": "JH-sixin-setup.exe",
+    "size": 407552,
+    "sha256": "08b9a3010339c45b64f676487fb6a49854f5b043b55b1f597ef12b30156d0b9c",
+    "url": "https://gitee.com/A754-01/JH-chat/releases/download/v1.0.03/JH-sixin-setup.exe"
   },
   "zip": {
-    "file": "JH chat 1.0.01.zip",
-    "size": 149978590,
-    "sha256": "4818A7782A147472BF34A0D6CA3577E147739568CB67A275FBDDBF16E8706080"
+    "file": "JH-sixin-1.0.03.zip",
+    "size": 149983774,
+    "sha256": "df3e458fac74d4480588d0b55988d417cf12ff0f6128104a3a6ee690d84a59da"
   },
   "parts": [
     {
-      "file": "JH chat 1.0.01.zip.001",
+      "file": "JH-sixin-1.0.03.zip.001",
       "size": 78643200,
-      "sha256": "A5C470152B4BE4B9679ABF8600CA151CB94303A91D893E2D05748C440C5BC950"
+      "sha256": "60b7c7c2ae0fc6b6ec36924ee05d10f776a2b0b3ec252823f671549747e3c1b9"
     },
     {
-      "file": "JH chat 1.0.01.zip.002",
-      "size": 71335390,
-      "sha256": "2D3FE54EA6D32ED1F4A26037F1A32345272C235D2F42AAB35890F49F658ABD1C"
+      "file": "JH-sixin-1.0.03.zip.002",
+      "size": 71340574,
+      "sha256": "ad60d4e9884a5d6e10db228a73f585194fa60e5bfe2442cdba32ba571c2794fa"
     }
   ],
   "notes": [
-    "接入 JH 授权中心登录（与 JH助手 / JH备忘录 同账号，支持 TOTP）",
-    "可用抖音账号数由服务器下发，超限拦截新增",
-    "登录页按 JH助手 版式与主题色重做",
-    "每 5 分钟复查会话，禁用/到期/取消授权/强制下线退回登录页，断网 24 小时宽限"
+    "软件正式更名为「JH私信」，安装目录与快捷方式同步改名",
+    "新增一键登录：本机加密记住账号密码，登录页显示上次账号头像，点一下即进主界面",
+    "新增「账号与安全」页：授权账号、可用抖音账号数、当前设备与登录状态、修改密码、清除本机抖音登录态、退出登录",
+    "主界面改为浅色主题，与 JH助手 同一套观感（白/浅灰底 + #B0121A 主色）",
+    "登录页窗口按钮为 Windows 原生扁平样式，头图可拖动窗口、双击最大化；去掉动态验证码输入框与授权中心提示行",
+    "安装器支持自定义安装位置（可装到 D 盘等非系统盘），并记住上次选择"
   ]
 }
