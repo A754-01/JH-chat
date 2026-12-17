@@ -2,9 +2,18 @@
   "name": "JH chat",
   "version": "1.0.01",
   "date": "2026-12-17",
+  "site_url": "https://tcnj47ll92jq.doubao.link/app/app_17m4vx8h8s4",
   "release_page": "https://gitee.com/A754-01/JH-chat/releases/tag/v1.0.01",
   "source_repo": "https://gitee.com/A754-01/JH-chat-Source",
+  "install_dir": "JH chat",
+  "download_base": "https://gitee.com/A754-01/JH-chat/releases/download/v1.0.01/",
   "installer": {
+    "file": "JH-chat-1.0.01-setup.exe",
+    "size": 403456,
+    "sha256": "57d0be317afaeb6d8a6051ffedd2abf00fe65a442c76482155566a3bba84ef25",
+    "url": "https://gitee.com/A754-01/JH-chat/raw/main/JH-chat-1.0.01-setup.exe"
+  },
+  "zip": {
     "file": "JH chat 1.0.01.zip",
     "size": 149978590,
     "sha256": "4818A7782A147472BF34A0D6CA3577E147739568CB67A275FBDDBF16E8706080"
@@ -21,7 +30,6 @@
       "sha256": "2D3FE54EA6D32ED1F4A26037F1A32345272C235D2F42AAB35890F49F658ABD1C"
     }
   ],
-  "merge_tool": "合并解压.bat",
   "notes": [
     "接入 JH 授权中心登录（与 JH助手 / JH备忘录 同账号，支持 TOTP）",
     "可用抖音账号数由服务器下发，超限拦截新增",
