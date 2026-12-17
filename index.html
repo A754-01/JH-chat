@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JH chat 1.0.01 下载</title>
+<style>
+:root{
+  --primary:#B0121A; --primary-dark:#7C0A0F; --header-end:#D2353A;
+  --bg:#F4F5F7; --line:#EBEDEF; --text:#1B1D20; --text2:#69707A; --text3:#9AA1AB;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font:15px/1.6 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.header{background:linear-gradient(315deg,var(--header-end),var(--primary) 55%,var(--primary-dark));color:#fff;padding:48px 24px 40px;border-radius:0 0 30px 30px;text-align:center}
+.header h1{font-size:34px;letter-spacing:1px}
+.header p{opacity:.9;margin-top:8px;font-size:14px}
+.badge{display:inline-block;margin-top:16px;padding:5px 14px;border-radius:999px;background:rgba(255,255,255,.16);font-size:13px}
+.wrap{max-width:760px;margin:24px auto 60px;padding:0 20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;margin-bottom:18px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.card h2{font-size:17px;margin-bottom:14px}
+.card h2 span{color:var(--primary)}
+.btn{display:flex;align-items:center;justify-content:space-between;gap:12px;text-decoration:none;color:#fff;background:linear-gradient(90deg,var(--primary),var(--header-end));border-radius:14px;padding:14px 18px;font-weight:600;margin-bottom:10px}
+.btn:hover{filter:brightness(1.06)}
+.btn small{font-weight:400;opacity:.85;font-size:12px}
+.btn.ghost{background:#fff;color:var(--primary);border:1.5px solid var(--primary)}
+ol,ul{margin-left:20px}
+li{margin:6px 0}
+code{background:#FAF6F6;border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:13px}
+.muted{color:var(--text2);font-size:13px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}
+th{color:var(--text2);font-weight:500}
+.foot{text-align:center;color:var(--text3);font-size:12px;margin-top:26px}
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>JH chat</h1>
+  <p>多抖音账号私信助手 · 授权中心统一登录</p>
+  <div class="badge">最新版本 1.0.01 · 2026-12-17</div>
+</div>
+<div class="wrap">
+
+  <div class="card">
+    <h2>下载 <span>Windows x64</span></h2>
+    <a class="btn" href="https://gitee.com/A754-01/JH-chat/releases/download/v1.0.01/JH%20chat%201.0.01.zip.001">JH chat 1.0.01.zip.001 <small>75.00 MB</small></a>
+    <a class="btn" href="https://gitee.com/A754-01/JH-chat/releases/download/v1.0.01/JH%20chat%201.0.01.zip.002">JH chat 1.0.01.zip.002 <small>68.03 MB</small></a>
+    <a class="btn ghost" href="https://gitee.com/A754-01/JH-chat/releases/download/v1.0.01/JH-chat-1.0.01-merge.bat">JH-chat-1.0.01-merge.bat <small>一键合并并解压</small></a>
+    <p class="muted" style="margin-top:8px">安装包 143MB，超过 Gitee 单文件上限，拆成两个分卷放在 Release 附件。三个文件下到同一文件夹，双击合并脚本即可。</p>
+  </div>
+
+  <div class="card">
+    <h2>安装步骤</h2>
+    <ol>
+      <li>把 <code>.001</code>、<code>.002</code>、<code>合并解压.bat</code> 放到同一个文件夹</li>
+      <li>双击 <code>合并解压.bat</code>，自动合并分卷并解压出 <code>JH chat 1.0.01\</code></li>
+      <li>双击 <code>JH chat.exe</code> 启动，免安装，文件夹可随意移动</li>
+      <li>用授权中心账号登录（与 JH助手 / JH备忘录 同一个账号）</li>
+    </ol>
+    <p class="muted" style="margin-top:10px">合并后 zip 的 SHA256：<code>4818A778…8706080</code></p>
+  </div>
+
+  <div class="card">
+    <h2>1.0.01 更新内容</h2>
+    <ul>
+      <li>接入 JH 授权中心登录，支持 TOTP 动态验证码</li>
+      <li>可用抖音账号数由服务器下发，超限时拦截新增</li>
+      <li>登录页按 JH助手 版式与主题色重做</li>
+      <li>每 5 分钟复查会话，禁用 / 到期 / 取消授权 / 强制下线 立即退回登录页</li>
+      <li>断网 24 小时宽限期，超期需重新登录</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>版本</h2>
+    <table>
+      <tr><th>版本</th><th>日期</th><th>说明</th></tr>
+      <tr><td>1.0.01</td><td>2026-12-17</td><td>授权中心登录、服务端下发账号数、登录页改版</td></tr>
+      <tr><td>0.4.54</td><td>2026-12-16</td><td>原版基线</td></tr>
+    </table>
+  </div>
+
+  <p class="foot">JH chat · 发布库 https://gitee.com/A754-01/JH-chat</p>
+</div>
+</body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "name": "JH chat",
+  "version": "1.0.01",
+  "date": "2026-12-17",
+  "release_page": "https://gitee.com/A754-01/JH-chat/releases/tag/v1.0.01",
+  "source_repo": "https://gitee.com/A754-01/JH-chat-Source",
+  "installer": {
+    "file": "JH chat 1.0.01.zip",
+    "size": 149978590,
+    "sha256": "4818A7782A147472BF34A0D6CA3577E147739568CB67A275FBDDBF16E8706080"
+  },
+  "parts": [
+    {
+      "file": "JH chat 1.0.01.zip.001",
+      "size": 78643200,
+      "sha256": "A5C470152B4BE4B9679ABF8600CA151CB94303A91D893E2D05748C440C5BC950"
+    },
+    {
+      "file": "JH chat 1.0.01.zip.002",
+      "size": 71335390,
+      "sha256": "2D3FE54EA6D32ED1F4A26037F1A32345272C235D2F42AAB35890F49F658ABD1C"
+    }
+  ],
+  "merge_tool": "合并解压.bat",
+  "notes": [
+    "接入 JH 授权中心登录（与 JH助手 / JH备忘录 同账号，支持 TOTP）",
+    "可用抖音账号数由服务器下发，超限拦截新增",
+    "登录页按 JH助手 版式与主题色重做",
+    "每 5 分钟复查会话，禁用/到期/取消授权/强制下线退回登录页，断网 24 小时宽限"
+  ]
+}
