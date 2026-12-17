@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#B0121A">
-<title>JH私信 1.0.03 下载</title>
+<title>JH私信 1.0.04 下载</title>
 <style>
 :root{
   --primary:#B0121A; --primary-dark:#7C0A0F; --header-end:#D2353A;
@@ -50,17 +50,17 @@ ul.feat li:before{content:"";position:absolute;left:2px;top:9px;width:6px;height
 <div class="hero">
   <h1>JH私信</h1>
   <div class="sub">多抖音账号私信助手 · JH账号后台中心统一登录</div>
-  <div class="pill"><i></i>最新版本 1.0.03 · Windows x64</div>
+  <div class="pill"><i></i>最新版本 1.0.04 · Windows x64</div>
 </div>
 
 <div class="wrap">
 
   <div class="card">
-    <h2><b></b>下载安装器</h2>
-    <a class="btn" href="https://gitee.com/A754-01/JH-chat/releases/download/v1.0.03/JH-sixin-setup.exe">
+    <h2><b></b>下载安装器（首次安装）</h2>
+    <a class="btn" href="https://gitee.com/A754-01/JH-chat/releases/download/v1.0.04/JH-sixin-setup.exe">
       <span>JH-sixin-setup.exe</span><small>398 KB · 自动安装</small>
     </a>
-    <div class="note">只要下这一个文件。双击后它会自动下载 143MB 安装包、校验完整性，默认装到 <code>%LOCALAPPDATA%\Programs\JH私信</code>；想装到 D 盘等其它盘，在安装界面把「安装位置」改成 <code>D:\JH私信</code> 或点「更改…」选目录，下次会记住。<br>安装器每次启动都会读最新版本，以后升级也只需要重新点这个按钮。</div>
+    <div class="note">首次安装只要下这一个文件。双击后它会自动下载约 139MB 安装包、校验完整性，默认装到 <code>%LOCALAPPDATA%\Programs\JH私信</code>；想装到 D 盘等其它盘，在安装界面把「安装位置」改成 <code>D:\JH私信</code> 或点「更改…」选目录，下次会记住。<br>安装器只用于首次安装/修复。安装 1.0.04 后，后续升级在软件内完成：启动时静默检查，发现新版本由你选择是否下载，直接下载更新分卷并自动重启，不用再重新下载安装器。</div>
   </div>
 
   <div class="card">
@@ -72,20 +72,17 @@ ul.feat li:before{content:"";position:absolute;left:2px;top:9px;width:6px;height
       <li>点「重新安装」，进度条跑完点「启动 JH私信」或桌面快捷方式打开</li>
       <li>用JH账号后台中心账号登录（与 JH助手 同一个账号）</li>
     </ol>
-    <p class="muted">安装过程需要联网（下载 143MB，约 1～3 分钟，视网速）。</p>
+    <p class="muted">安装过程需要联网（下载约 139MB，约 1～3 分钟，视网速）。</p>
   </div>
 
   <div class="card">
-    <h2><b></b>1.0.03 更新内容</h2>
+    <h2><b></b>1.0.04 更新内容</h2>
     <ul class="feat">
-      <li>软件更名为「JH私信」，安装目录与桌面快捷方式同步改名，老数据与抖音登录态保留</li>
-      <li>新增一键登录：勾选「记住账号密码」后，下次启动登录页直接显示账号头像，点一下进主界面</li>
-      <li>新增「账号与安全」页：授权账号、可用抖音账号数、当前设备与登录状态、修改密码、清除本机抖音登录态、退出登录</li>
-      <li>主界面改为深色主题（长时间看不刺眼），红色 #B0121A 作强调色；登录页保持 JH助手 版式</li>
-      <li>登录页：Windows 原生扁平窗口按钮、头图可拖动/双击最大化；去掉动态验证码输入框与JH账号后台中心提示行</li>
-      <li>安装器支持自定义安装位置（可装 D 盘等非系统盘，记住上次选择）</li>
-      <li>修复：后台改「可用抖音账号数」后不再等 5 分钟——打开左侧「我」→「账号与安全」立刻向服务器复查，标题栏与面板同步刷新</li>
-      <li>新增：后台账号列表显示每个账号「抖音号 已用 / 上限 / 剩余」，软件登录及增减抖音号时自动上报，管理员不用再逐个问</li>
+      <li>新增应用内更新：启动时静默检查，发现新版本由用户自行选择是否下载</li>
+      <li>更新弹窗只显示版本和更新包大小，不显示更新内容；选择更新后直接下载更新分卷、校验并替换程序，自动重启，不用重新下载安装器</li>
+      <li>移除旧云端授权与旧管理员页，只保留 JH账号后台中心</li>
+      <li>保留 JH私信 更名、一键登录、账号与安全、深色主界面、自定义安装位置和账号数配额</li>
+      <li>已安装 1.0.03 的用户需要手动安装一次 1.0.04，之后才能应用内更新</li>
     </ul>
   </div>
 
@@ -103,14 +100,15 @@ ul.feat li:before{content:"";position:absolute;left:2px;top:9px;width:6px;height
     <h2><b></b>版本与校验</h2>
     <table class="ver">
       <tr><th>版本</th><th>日期</th><th>说明</th></tr>
+      <tr><td>1.0.04</td><td>2026-12-18</td><td>新增应用内更新；移除旧云端授权与旧管理员页</td></tr>
       <tr><td>1.0.03</td><td>2026-12-17</td><td>更名 JH私信、一键登录、账号与安全页、深色主题、自定义安装位置</td></tr>
       <tr><td>1.0.02</td><td>2026-12-17</td><td>原生窗口按钮、去 TOTP 与JH账号后台中心提示行、安装器可选安装盘</td></tr>
       <tr><td>1.0.01</td><td>2026-12-17</td><td>JH账号后台中心登录、账号数下发、登录页改版、单文件安装器</td></tr>
     </table>
-    <p class="muted">安装包 SHA256：<br><span class="hash">59873eaeaef91c43223de1d65794c679a211435353123d211c4f398e9c6a1437</span></p>
+    <p class="muted">安装包 SHA256：<br><span class="hash">103dea19b16a05f36b33578955249af322c7f33888a4136f2e1ce3988904494c</span></p>
   </div>
 
-  <p class="foot">JH私信 · 1.0.03<br>安装包托管于 Gitee Release</p>
+  <p class="foot">JH私信 · 1.0.04<br>安装包托管于 Gitee Release</p>
 </div>
 
 </body>
