@@ -73,6 +73,25 @@ copy /b "JH chat 1.0.01.zip.001"+"JH chat 1.0.01.zip.002" "JH chat 1.0.01.zip"
 | `version.json` | 当前版本、分卷大小与 SHA256、更新说明 |
 | `合并解压.bat` | 合并 + 解压脚本（与 Release 附件里的 `JH-chat-1.0.01-merge.bat` 相同） |
 
+## 发版流程（仓库只保留最新版安装包）
+
+1. 改源码 `package.json` 的 `version`（平时本地调试不改，只在发版时改）
+2. 重新打包 `JH chat <版本>.zip`，按 75MB 拆成 `.001` / `.002`
+3. 建新 Release 与 tag `v<版本>`，上传两个分卷 + 合并脚本
+4. 更新本仓库 `version.json`：`version`、`date`、`download_base`（指向新 tag）、`parts`、`zip.sha256`
+5. **删掉上一版 Release**（附件随之清除，仓库只留最新版；tag 可留作历史记录）
+6. 下载页如需改文案再重新发布一次
+
+安装器不用重新编译：它启动时读 `version.json`，跟着最新版走。
+
+删除旧 Release 附件（token 从环境变量读，不要提交进仓库）：
+
+```powershell
+$tok = $env:GITEE_TOKEN
+$old = Invoke-RestMethod "https://gitee.com/api/v5/repos/A754-01/JH-chat/releases?access_token=$tok"
+$old | Where-Object { $_.tag_name -ne "v1.0.01" } | ForEach-Object { "待删除：$($_.tag_name) id=$($_.id)" }
+```
+
 ## 版本历史
 
 | 版本 | 日期 | 说明 |
