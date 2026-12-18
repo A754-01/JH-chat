@@ -1,40 +1,11 @@
 {
-  "name": "JH私信",
-  "version": "1.0.04",
-  "date": "2026-12-18",
+  "version": "1.0.10",
+  "download_base": "https://jhchat-download-2026.obs.cn-southwest-2.myhuaweicloud.com/v1.0.10",
   "site_url": "https://tcnj47ll92jq.doubao.link/app/app_17m4vx8h8s4",
-  "release_page": "https://github.com/A754-01/JH-chat/releases/tag/v1.0.04",
-  "source_repo": "https://github.com/A754-01/JH-chat-Source",
   "install_dir": "JH私信",
-  "download_base": "https://github.com/A754-01/JH-chat/releases/download/v1.0.04/",
-  "installer": {
-    "file": "JH-sixin-setup.exe",
-    "size": 406528,
-    "sha256": "09b482eb080b12695671a8d77323cbd7acc10109e90bd206b6803a0305c89623",
-    "url": "https://github.com/A754-01/JH-chat/releases/download/v1.0.04/JH-sixin-setup.exe"
-  },
-  "zip": {
-    "file": "JH-sixin-1.0.04.zip",
-    "size": 149953447,
-    "sha256": "0446b577d2f0c551cbf168dc4f9ab37096f1ed0ea6183e2f977b8894dca3158a"
-  },
   "parts": [
-    {
-      "file": "JH-sixin-1.0.04.zip.001",
-      "size": 78643200,
-      "sha256": "35b3232711e34bcaef1a9b3c83dbe97b07032cb5d5aa01a173234f5ec5cf3f43"
-    },
-    {
-      "file": "JH-sixin-1.0.04.zip.002",
-      "size": 71310247,
-      "sha256": "4a4f561172a4af1310e76b37c578c1f76ea3ae04731dcb69328769e254032c2a"
-    }
+    { "file": "JH-sixin-1.0.10.zip", "size": 147670242, "sha256": "d1aa214c550a4d69b568cb791280673e9a5434334b8ce33476356e1e3f037551" }
   ],
-  "notes": [
-    "更新源迁到 GitHub：源码、更新清单和安装包都走 GitHub",
-    "新增应用内更新：启动时静默检查，发现新版本由用户自行选择是否下载；更新弹窗只显示版本和更新包大小，不显示更新内容",
-    "选择更新后直接下载更新分卷、校验后替换程序并自动重启，不再下载安装器；安装器只负责首次安装/修复",
-    "移除旧云端授权与旧管理员页，只保留 JH账号后台中心",
-    "安装器读取 GitHub 的 version.json；已装旧版（1.0.03 或旧 1.0.04）需手动安装一次 1.0.04"
-  ]
+  "zip": { "size": 147670242, "sha256": "d1aa214c550a4d69b568cb791280673e9a5434334b8ce33476356e1e3f037551" },
+  "notes": "1.0.10：新增「登录态云同步」——抖音账号登录态加密备份到你的 OBS 私有空间，换电脑登录同一 JH 账号自动恢复，无需重新扫码（设置 → 登录态云同步，需填 AK/SK 与同步口令）。"
 }
