@@ -57,10 +57,10 @@ ul.feat li:before{content:"";position:absolute;left:2px;top:9px;width:6px;height
 
   <div class="card">
     <h2><b></b>下载安装器（首次安装）</h2>
-    <a class="btn" href="https://gitee.com/A754-01/JH-chat/releases/download/v1.0.04/JH-sixin-setup.exe">
-      <span>JH-sixin-setup.exe</span><small>398 KB · 自动安装</small>
+    <a class="btn" href="https://github.com/A754-01/JH-chat/releases/download/v1.0.04/JH-sixin-setup.exe">
+      <span>JH-sixin-setup.exe</span><small>397 KB · 自动安装</small>
     </a>
-    <div class="note">首次安装只要下这一个文件。双击后它会自动下载约 139MB 安装包、校验完整性，默认装到 <code>%LOCALAPPDATA%\Programs\JH私信</code>；想装到 D 盘等其它盘，在安装界面把「安装位置」改成 <code>D:\JH私信</code> 或点「更改…」选目录，下次会记住。<br>安装器只用于首次安装/修复。安装 1.0.04 后，后续升级在软件内完成：启动时静默检查，发现新版本由你选择是否下载，直接下载更新分卷并自动重启，不用再重新下载安装器。</div>
+    <div class="note">首次安装只要下这一个文件。双击后它会自动下载约 143MB 安装包、校验完整性，默认装到 <code>%LOCALAPPDATA%\Programs\JH私信</code>；想装到 D 盘等其它盘，在安装界面把「安装位置」改成 <code>D:\JH私信</code> 或点「更改…」选目录，下次会记住。<br>安装器只用于首次安装/修复。安装 1.0.04 后，后续升级在软件内完成：启动时静默检查，发现新版本由你选择是否下载，直接下载更新分卷并自动重启，不用再重新下载安装器。</div>
   </div>
 
   <div class="card">
@@ -72,17 +72,18 @@ ul.feat li:before{content:"";position:absolute;left:2px;top:9px;width:6px;height
       <li>点「重新安装」，进度条跑完点「启动 JH私信」或桌面快捷方式打开</li>
       <li>用JH账号后台中心账号登录（与 JH助手 同一个账号）</li>
     </ol>
-    <p class="muted">安装过程需要联网（下载约 139MB，约 1～3 分钟，视网速）。</p>
+    <p class="muted">安装过程需要联网（下载约 143MB，约 1～3 分钟，视网速）。</p>
   </div>
 
   <div class="card">
     <h2><b></b>1.0.04 更新内容</h2>
     <ul class="feat">
+      <li>更新源与源码迁到 GitHub，安装包和更新清单改由 GitHub 提供</li>
       <li>新增应用内更新：启动时静默检查，发现新版本由用户自行选择是否下载</li>
       <li>更新弹窗只显示版本和更新包大小，不显示更新内容；选择更新后直接下载更新分卷、校验并替换程序，自动重启，不用重新下载安装器</li>
       <li>移除旧云端授权与旧管理员页，只保留 JH账号后台中心</li>
       <li>保留 JH私信 更名、一键登录、账号与安全、深色主界面、自定义安装位置和账号数配额</li>
-      <li>已安装 1.0.03 的用户需要手动安装一次 1.0.04，之后才能应用内更新</li>
+      <li>已安装旧版（1.0.03 或旧 1.0.04）的用户需要手动安装一次 1.0.04，之后才能应用内更新</li>
     </ul>
   </div>
 
@@ -100,15 +101,15 @@ ul.feat li:before{content:"";position:absolute;left:2px;top:9px;width:6px;height
     <h2><b></b>版本与校验</h2>
     <table class="ver">
       <tr><th>版本</th><th>日期</th><th>说明</th></tr>
-      <tr><td>1.0.04</td><td>2026-12-18</td><td>新增应用内更新；移除旧云端授权与旧管理员页</td></tr>
+      <tr><td>1.0.04</td><td>2026-12-18</td><td>GitHub 迁移版；新增应用内更新；移除旧云端授权与旧管理员页</td></tr>
       <tr><td>1.0.03</td><td>2026-12-17</td><td>更名 JH私信、一键登录、账号与安全页、深色主题、自定义安装位置</td></tr>
       <tr><td>1.0.02</td><td>2026-12-17</td><td>原生窗口按钮、去 TOTP 与JH账号后台中心提示行、安装器可选安装盘</td></tr>
       <tr><td>1.0.01</td><td>2026-12-17</td><td>JH账号后台中心登录、账号数下发、登录页改版、单文件安装器</td></tr>
     </table>
-    <p class="muted">安装包 SHA256：<br><span class="hash">103dea19b16a05f36b33578955249af322c7f33888a4136f2e1ce3988904494c</span></p>
+    <p class="muted">安装包 SHA256：<br><span class="hash">0446b577d2f0c551cbf168dc4f9ab37096f1ed0ea6183e2f977b8894dca3158a</span></p>
   </div>
 
-  <p class="foot">JH私信 · 1.0.04<br>安装包托管于 Gitee Release</p>
+  <p class="foot">JH私信 · 1.0.04<br>安装包托管于 GitHub Release</p>
 </div>
 
 </body>
